@@ -62,7 +62,7 @@
     "eslint-plugin-n": "^17.24.0",
     "globals": "^17.5.0",
     "js-yaml": "^4.1.1",
-    "minimatch": "^10.2.5",
+    "minimatch": "^11.0.10",
     "mocha": "^11.7.5",
     "mocha-sugar-free": "^1.4.0",
     "npm-run-all2": "^8.0.4",
